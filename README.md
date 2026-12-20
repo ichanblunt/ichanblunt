@@ -16,6 +16,7 @@ My journey in computer information systems at James Madison University has led m
 | Active Directory (server 2022)  | <a href="https://github.com/ichanblunt/AD-lab"> AD-Lab (setting up environment)</a>|
 | Microsoft 365 Admin Center | <a href="https://github.com/ichanblunt/365-Admin-Center"> 365-Admin-Center</a>|
 | Microsoft User onboarding/transfers/offboarding | <a href="https://github.com/ichanblunt/Onboarding-Moving-Leaving-Runbook"> Microsoft User onboarding/transfers/offboarding</a>| 
+| Entra Admin Center security | <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>| 
 
 ## Tools
 Active Directory
@@ -38,3 +39,4 @@ Microsoft Entra ID
 - <a href="https://github.com/ichanblunt/AD-lab"> AD-Lab (setting up environment)</a>
 - <a href="https://github.com/ichanblunt/365-Admin-Center"> 365-Admin-Center</a>
 - <a href="https://github.com/ichanblunt/Onboarding-Moving-Leaving-Runbook"> Microsoft User onboarding/transfers/offboarding</a>
+- <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>|
