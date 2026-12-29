@@ -42,3 +42,4 @@ Microsoft Entra ID
 - <a href="https://github.com/ichanblunt/365-Admin-Center"> 365-Admin-Center</a>
 - <a href="https://github.com/ichanblunt/Onboarding-Moving-Leaving-Runbook"> Microsoft User onboarding/transfers/offboarding</a>
 - <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>
+- <a href="https://github.com/ichanblunt/Hybrid-Identity/blob/main/README.md"> Hybrid identity</a>
