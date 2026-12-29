@@ -35,6 +35,8 @@ Microsoft 365 Admin Center
 
 Microsoft Entra ID
 
+Microsoft Cloud Sync
+
 ## Projects
 - <a href="https://github.com/ichanblunt/Vulnerability-Assessment-Lab-">Vulnerability Assessment Lab</a>
 - <a href="https://github.com/ichanblunt/Metasploit-Lab"> Metasploit Lab</a> 
