@@ -48,4 +48,4 @@ Microsoft Intune
 - <a href="https://github.com/ichanblunt/Onboarding-Moving-Leaving-Runbook"> Microsoft User onboarding/transfers/offboarding</a>
 - <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>
 - <a href="https://github.com/ichanblunt/Hybrid-Identity/blob/main/README.md"> Hybrid identity</a>
-- <a href="https://github.com/ichanblunt/-Endpoint_Enrollment-and-Compliance/blob/main/README.md"> Device enrollment and compliance</a>|
+- <a href="https://github.com/ichanblunt/-Endpoint_Enrollment-and-Compliance/blob/main/README.md"> Device enrollment and compliance</a>
