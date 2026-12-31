@@ -19,7 +19,7 @@ My journey in computer information systems at James Madison University has led m
 | Entra Admin Center security | <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>| 
 | On-prem AD to Entra ID sync | <a href="https://github.com/ichanblunt/Hybrid-Identity/blob/main/README.md"> Hybrid identity</a>| 
 | Intune endpoint enrollment and compliance | <a href="https://github.com/ichanblunt/-Endpoint_Enrollment-and-Compliance/blob/main/README.md"> Device enrollment and compliance</a>| 
-
+| Intune Application Deployment and configuration |<a href="https://github.com/ichanblunt/Application-Deployment-and-Configuration-Pollicies/blob/main/README.md"> App deployment and Configurations</a>|
 
 ## Tools
 Active Directory
@@ -49,3 +49,4 @@ Microsoft Intune
 - <a href="https://github.com/ichanblunt/Authentication-and-security/blob/main/README.md"> Microsoft Entra Admin Center conditional access policies</a>
 - <a href="https://github.com/ichanblunt/Hybrid-Identity/blob/main/README.md"> Hybrid identity</a>
 - <a href="https://github.com/ichanblunt/-Endpoint_Enrollment-and-Compliance/blob/main/README.md"> Device enrollment and compliance</a>
+- <a href="https://github.com/ichanblunt/Application-Deployment-and-Configuration-Pollicies/blob/main/README.md"> App deployment and Configurations</a>
